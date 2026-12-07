@@ -56,7 +56,7 @@ sections:
         - [Maddy Wyburd](https://researchprofiles.ku.dk/en/persons/madeleine-wyburd/)
         
         ### Alumni
-        - Nathan Ngo
+        - Nathan Ngo \- Research Assistant (2021 \- 2026)
         - Renfei Liu \- Postdoctoral Fellow (2023 \- 2025); Subsequently: Postdoctoral Fellow at MGB NeuroAI Center 
         - Areej Sayeed  \- Research Assistant (2023 \- 2025); Subsequently: MS Candidate in Neuroscience at Northwestern 
         - William Kelley \- Research Technician (2022 \- 2024); Subsequently: Data Analyst with Dr. Diana Rosas, MGH
