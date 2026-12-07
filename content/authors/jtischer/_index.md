@@ -10,6 +10,8 @@ last_name: Tischer
 authors:
   - jtischer
 
+visitof: true
+
 paper_author_aliases:
 
 # Is this the primary user of the site?
