@@ -1,6 +1,6 @@
 {{- define "main" -}}
 
-{{ warnf "LOCAL PUBLICATION TEMPLATE IS RUNNING" }}
+<!-- {{ warnf "LOCAL PUBLICATION TEMPLATE IS RUNNING" }} -->
 
 {{/* Require Isotope */}}
 {{ $.Page.Store.Set "has_isotope" true }}
@@ -37,8 +37,8 @@
   {{ end }}
 {{ end }}
 
-{{ warnf "VISITOR ALIASES: %v" $visitorAliases }}
-{{ warnf "MEMBER ALIASES: %v" $memberAliases }}
+<!-- {{ warnf "VISITOR ALIASES: %v" $visitorAliases }}
+{{ warnf "MEMBER ALIASES: %v" $memberAliases }} -->
       
       {{/* Keep only publications that are not exclusively visitor-authored. */}}
       {{ $visiblePages := slice }}
