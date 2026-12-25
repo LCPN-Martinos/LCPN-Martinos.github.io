@@ -33,7 +33,7 @@ sections:
       text: | 
         ### Collaborators
         - [Jean Augustinack](https://www.martinos.org/investigator/jean-augustinack/)
-        - [Adrian Dalca](https://www.mit.edu/~adalca/)
+        - [Adrian Dalca](https://adalca.github.io/)
         - [Bruce Fischl](https://www.martinos.org/investigator/bruce-fischl/)
         - [Melanie Ganz-Benjaminsen](https://sites.google.com/view/melanieganz/home)
         - [Malte Hoffmann](https://malte.cz/)
